@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-B5Qt9EMX.js";import{c as o}from"./index-4imgeuyP.js";const r=document.getElementById("stage");o(r,{rigUrl:"/model/kisaki/rig.json",autoBlink:!0,autoBreath:!0,cursorFollow:!0,view:{zoom:1,panY:-.04}}).then(e=>{console.log("Kisaki player ready"),window.player=e});
