@@ -1,8 +1,11 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-  X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(self), microphone=(self), gyroscope=(self), accelerometer=(self), geolocation=()
+
+/minimal
+  ! X-Frame-Options
+  Content-Security-Policy: frame-ancestors 'self' https://my-blog.aoj7566.workers.dev
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
